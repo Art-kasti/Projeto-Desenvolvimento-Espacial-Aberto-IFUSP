@@ -8,13 +8,13 @@ Este repositório reúne tipos diferentes de materiais: código, textos, desenho
 
 A política abaixo estabelece a intenção de licenciamento para materiais originais produzidos especificamente para este projeto. Ela não altera a licença de materiais de terceiros e não concede direitos sobre conteúdos que o projeto não tenha autorização para publicar.
 
-O arquivo `LICENSE` na raiz contém o texto da **GNU General Public License, versão 3 (GPL-3.0)**. A intenção do projeto é aplicá-la ao código-fonte e aos scripts do projeto. Para evitar dúvidas, cada diretório ou arquivo deverá indicar sua licença quando o conteúdo não estiver coberto pela GPL-3.0.
+O arquivo `LICENSE` na raiz contém o texto da **GNU Affero General Public License, versão 3 (AGPL-3.0-or-later)**. A intenção do projeto é aplicá-la ao código-fonte e aos scripts originais do projeto. Para evitar dúvidas, cada diretório ou arquivo deverá indicar sua licença quando o conteúdo não estiver coberto pela AGPL-3.0-or-later. A mudança de licença não altera automaticamente materiais de terceiros nem contribuições anteriores cujos titulares não tenham concedido os direitos necessários.
 
 ## 2. Licenças por tipo de conteúdo
 
 | Tipo de conteúdo | Licença pretendida | Aplicação |
 |---|---|---|
-| Código-fonte, programas e scripts | **GPL-3.0** | Permite usar, estudar, modificar e redistribuir o software, preservando as condições de reciprocidade da licença. |
+| Código-fonte, programas e scripts | **AGPL-3.0-or-later** | Permite usar, estudar, modificar e redistribuir o software, preservando as condições de reciprocidade. A seção 13 também exige que, quando uma versão modificada permitir interação remota por rede, todos os usuários que interagem remotamente recebam uma oferta destacada de acesso gratuito ao código-fonte correspondente dessa versão. |
 | Documentação, textos, relatórios e materiais didáticos originais | **CC BY-SA 4.0** | Permite compartilhar e adaptar, inclusive para fins comerciais, desde que haja atribuição e que adaptações sejam compartilhadas sob a mesma licença. |
 | Desenhos técnicos, esquemas, arquivos CAD e documentação de hardware | **CERN-OHL-S-2.0** | Licença de hardware de reciprocidade forte; adequada quando se deseja que versões modificadas dos projetos de hardware permaneçam abertas sob condições equivalentes. |
 | Dados e conjuntos de dados científicos | **A definir para cada conjunto**; considerar CC BY 4.0 ou CC0 quando apropriado | A escolha depende da origem dos dados, dos direitos envolvidos, da privacidade, de consentimentos e de exigências institucionais. |
@@ -65,7 +65,7 @@ A condição de colaborador do projeto não significa, por si só, que a pessoa 
 
 ## 7. Como indicar a licença
 
-- Código e scripts: manter referência à GPL-3.0 e incluir avisos de direitos autorais quando aplicável.
+- Código e scripts: manter referência à AGPL-3.0-or-later e incluir avisos de direitos autorais quando aplicável. Em versões modificadas que permitam interação remota por rede, observar a seção 13 e disponibilizar aos usuários remotos uma forma destacada de obter gratuitamente o código-fonte correspondente.
 - Documentação e materiais didáticos: indicar “CC BY-SA 4.0” e incluir atribuição/autoria.
 - Hardware e CAD: indicar “CERN-OHL-S-2.0” nos arquivos e diretórios pertinentes.
 - Dados: incluir um arquivo `README` ou metadados com a licença e as condições específicas de reutilização.
@@ -80,7 +80,7 @@ Esta política é uma orientação de organização do repositório, não um par
 
 ## Referências oficiais
 
-- [GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.html)
+- [GNU Affero General Public License v3.0](https://www.gnu.org/licenses/agpl-3.0.html)
 - [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/)
 - [CERN Open Hardware Licence Version 2 — Strongly Reciprocal](https://ohwr.org/project/cernohl/wikis/Documents/CERN-OHL-version-2)
 - [Creative Commons: Frequently Asked Questions](https://creativecommons.org/faq/)
