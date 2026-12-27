@@ -8,7 +8,7 @@ Este documento reúne as licenças de referência do Projeto de Desenvolvimento 
 
 | Categoria | Licença de referência | Onde se aplica |
 |---|---|---|
-| Código-fonte, programas e scripts | [GNU General Public License v3.0 (GPL-3.0)](https://www.gnu.org/licenses/gpl-3.0.html) | Código original do projeto, conforme os avisos aplicáveis. O texto incluído em [LICENSE](LICENSE). |
+| Código-fonte, programas e scripts | [GNU Affero General Public License v3.0 (AGPL-3.0-or-later)](https://www.gnu.org/licenses/agpl-3.0.html) | Código original do projeto, conforme os avisos aplicáveis. O texto incluído em [LICENSE](LICENSE). |
 | Documentação, textos, relatórios e materiais didáticos originais | [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/) | Materiais documentais originais que indiquem expressamente essa licença. |
 | Desenhos técnicos, esquemas, arquivos CAD e documentação de hardware | [CERN Open Hardware Licence Version 2 — Strongly Reciprocal (CERN-OHL-S-2.0)](https://ohwr.org/project/cernohl/wikis/Documents/CERN-OHL-version-2) | Projetos de hardware e materiais técnicos que indiquem expressamente essa licença. |
 | Dados e conjuntos de dados científicos | Definida individualmente para cada conjunto | A licença e eventuais restrições devem constar nos metadados ou no README do conjunto. CC BY 4.0 ou CC0 podem ser consideradas quando apropriadas. |
@@ -32,7 +32,7 @@ A autoria e os créditos devem ser preservados conforme a legislação aplicáve
 
 ## Referências oficiais
 
-- [GNU General Public License, versão 3](https://www.gnu.org/licenses/gpl-3.0.html)
+- [GNU Affero General Public License, versão 3](https://www.gnu.org/licenses/agpl-3.0.html)
 - [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/)
 - [CERN Open Hardware Licence Version 2](https://ohwr.org/project/cernohl/wikis/Documents/CERN-OHL-version-2)
 - [Creative Commons — Frequently Asked Questions](https://creativecommons.org/faq/)
