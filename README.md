@@ -96,7 +96,7 @@ Consulte [CONTRIBUTING.md](CONTRIBUTING.md). Sugestões iniciais podem ser envia
 
 ## Licenciamento
 
-O arquivo `LICENSE` na raiz contém a GNU GPL-3.0, destinada ao código-fonte e aos scripts do projeto. Documentação, desenhos de hardware, arquivos CAD e dados científicos podem exigir licenças diferentes.
+O arquivo `LICENSE` na raiz contém a GNU Affero General Public License, versão 3 (AGPL-3.0-or-later), destinada ao código-fonte e aos scripts do projeto. A AGPL acrescenta condições para versões modificadas que permitem interação remota por rede. Documentação, desenhos de hardware, arquivos CAD e dados científicos permanecem sujeitos às licenças específicas indicadas abaixo.
 
 Consulte o [índice de licenciamento e direitos autorais](LICENCIAMENTO.md) para visualizar as licenças de referência por categoria. A política completa, incluindo orientações para contribuições e materiais de terceiros, está em [docs/licensing-policy.md](docs/licensing-policy.md). A licença aplicável deve ser confirmada nos avisos do próprio arquivo, diretório ou conjunto de dados.
 
