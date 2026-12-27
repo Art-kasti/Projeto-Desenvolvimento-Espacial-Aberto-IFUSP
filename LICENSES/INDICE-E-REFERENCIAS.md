@@ -10,7 +10,7 @@ antes de adicionar os arquivos definitivos ao repositório.
 
 | Licença | SPDX | Texto oficial |
 |---|---|---|
-| GNU General Public License v3.0 | `GPL-3.0-only` | https://www.gnu.org/licenses/gpl-3.0.txt |
+| GNU Affero General Public License v3.0 (ou versões posteriores) | `AGPL-3.0-or-later` | https://www.gnu.org/licenses/agpl-3.0.txt |
 | Creative Commons BY-SA 4.0 | `CC-BY-SA-4.0` | https://creativecommons.org/licenses/by-sa/4.0/legalcode |
 | CERN-OHL-S-2.0 | `CERN-OHL-S-2.0` | https://cern-ohl.web.cern.ch/ |
 | Creative Commons BY 4.0 | `CC-BY-4.0` | https://creativecommons.org/licenses/by/4.0/legalcode |
@@ -18,7 +18,7 @@ antes de adicionar os arquivos definitivos ao repositório.
 
 ## Observações
 
-- A licença GNU GPL é destinada ao software; as licenças Creative Commons não
+- A licença GNU AGPL é destinada ao software; as licenças Creative Commons não
   devem ser usadas como licença geral para código-fonte.
 - A CERN-OHL-S-2.0 é destinada a projetos de hardware e seus arquivos-fonte.
 - CC BY 4.0 e CC0 1.0 são alternativas para dados, mas a escolha deve ser indicada
