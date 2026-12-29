@@ -69,6 +69,10 @@ Esse código pode  ser inserido logo em seguida no Password:(código do token).
 Clicando em fork e apertando o botão create fork,vocẽ pode criar um fork:
 <img width="1207" height="53" alt="image" src="https://github.com/user-attachments/assets/edef5d97-5ac1-45cd-b24b-6ad50ec7d34c" />
 
+Você pode adicionar(upload) ou criar arquivos também diretamente na página do seu fork:
+<img width="930" height="168" alt="image" src="https://github.com/user-attachments/assets/6bbb5bde-c886-487d-9494-8cc258edd3bb" />
+
+Outra opção é criar uma pasta em seu computador
 Na página do fork que você criou, apertando o botão verde CODE, copie o link HTTPS,
 ```https://github.com```
 
@@ -90,6 +94,7 @@ Você pode abrir o terminal na pasta com os arquivos e dar os seguintes comandos
 ```git commit -m "Minha contribuição"```
 
 ```git push```
+
 ### Mandar as alterações para o repositório original (Pull Request)
 Como você clonou o fork, o ´´´git push´´´ atualiza apenas a sua cópia no GitHub. Para enviar ao dono original:
 Acesse a página do seu fork no navegador.
@@ -98,8 +103,7 @@ Vai aparecer uma faixa dizendo "This branch is 1 commit ahead..."
 com um botão contribute> Open pull request.
 Clique nele, escreva o título/descrição e envie o Pull Request.
 
-
-No computador escolha onde quer salvar 
+Atenção também, com as sincronizações do repositório principal, no fork quando uma atualização acontece é possível sincronizar usan o botão Sync fork.
 
 ## Antes de começar
 
