@@ -10,7 +10,18 @@ Clicando em fork e apertando o botão create fork,vocẽ pode criar um fork:
 Você pode adicionar(upload) ou criar arquivos também diretamente na página do seu fork:
 <img width="930" height="168" alt="image" src="https://github.com/user-attachments/assets/6bbb5bde-c886-487d-9494-8cc258edd3bb" />
 
+#### Mandar as alterações para o repositório original (Pull Request)
+Como você clonou o fork, o ```git push``` atualiza apenas a sua cópia no GitHub. Para enviar ao dono original:
+Acesse a página do seu fork no navegador.
+
+Vai aparecer uma faixa dizendo "This branch is 1 commit ahead..."
+com um botão contribute> Open pull request.
+Clique nele, escreva o título/descrição e envie o Pull Request.
+
+
 Outra opção é criar uma pasta em seu computador, mas isso requer alguns passo.
+
+
 
 #### Preparando o ambiente (Pasta PC)
 
