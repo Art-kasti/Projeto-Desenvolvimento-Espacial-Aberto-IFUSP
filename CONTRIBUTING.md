@@ -60,7 +60,7 @@ Opção B: HTTPS com Gerenciador de Credenciais (Padrão no Windows)
 
 No primeiro git push ou git clone de um repositório privado, uma janela do navegador abrirá automaticamente pedindo para fazer login no GitHUB e autorizar o acesso.
 
-*Nota: quando der ```git push``` pode ser exigido o usuário e a senha, e a senha pode dar algum erro, uma coisa que se pode fazer é criar um token e usar ele como senha:
+*Nota: quando der ```git push``` pode ser exigido o usuário e a senha, e a senha pode dar algum erro, uma coisa que se pode fazer é criar um token e usar ele como senha, para isso:
 
 Clicar no círculo do seu perfil e ir em settings:
 
