@@ -4,6 +4,8 @@ A iniciativa busca desenvolver progressivamente conhecimentos científicos, mate
 
 > **Status:** Fase 0 — organização, revisão bibliográfica e definição do primeiro estudo experimental.  
 > **Natureza:** iniciativa independente em estruturação; não representa oficialmente o IFUSP, a USP ou qualquer outra instituição.
+> **Aviso:** O desenvolvimento principal (Issues, Pull Requests e discussões abertas para todas as universidades) ocorre no [GitHub](https://github.com/TiagoAndradeDominguesAlFisica/Projeto-Desenvolvimento-Espacial-Aberto-IFUSP).  
+> O repositório no [GitLab da USP](https://gitlab.uspdigital.usp.br/SEU_USUARIO/SEU_REPO) é um espelho institucional hospedado no Brasil.
 
 ## Princípios orientadores
 
