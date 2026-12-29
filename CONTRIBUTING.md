@@ -6,7 +6,8 @@ Obrigado pelo interesse no Projeto de Desenvolvimento Espacial Aberto. A colabor
 
 <details>
   <summary><h2> Opção software/site </h2></summary>
-Clicando em fork e apertando o botão create fork,vocẽ pode criar um fork:
+  
+Clicando em fork e apertando o botão create fork, você pode criar um fork:
 <img width="1207" height="53" alt="image" src="https://github.com/user-attachments/assets/edef5d97-5ac1-45cd-b24b-6ad50ec7d34c" />
 
 Você pode adicionar(upload) ou criar arquivos também diretamente na página do seu fork:
