@@ -112,7 +112,7 @@ Você pode abrir o terminal na pasta com os arquivos e dar os seguintes comandos
 ```git push```
 
 ### Mandar as alterações para o repositório original (Pull Request)
-Como você clonou o fork, o ´´´git push´´´ atualiza apenas a sua cópia no GitHub. Para enviar ao dono original:
+Como você clonou o fork, o ```git push``` atualiza apenas a sua cópia no GitHub. Para enviar ao dono original:
 Acesse a página do seu fork no navegador.
 
 Vai aparecer uma faixa dizendo "This branch is 1 commit ahead..."
