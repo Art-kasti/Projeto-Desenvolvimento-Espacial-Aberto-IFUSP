@@ -5,7 +5,7 @@ Obrigado pelo interesse no Projeto de Desenvolvimento Espacial Aberto. A colabor
 ## Contribuindo
 
 <details>
-  <summary><h2> Opção software/site </h2></summary>
+  <summary><h2> Opção software/site(clicar para abrir) </h2></summary>
   
 Clicando em fork e apertando o botão create fork, você pode criar um fork:
 <img width="1207" height="53" alt="image" src="https://github.com/user-attachments/assets/edef5d97-5ac1-45cd-b24b-6ad50ec7d34c" />
@@ -25,7 +25,7 @@ Outra opção é criar uma pasta em seu computador, mas isso requer alguns passo
 
 <details>
   
-<summary><h2> Opção Pasta no computador </h2></summary>
+<summary><h2> Opção Pasta no computador(clicar para abrir) </h2></summary>
 
 Primeiro configurar o Git no computador: no caso do Windows https://git-scm.com/install/windows.
 
