@@ -1,8 +1,8 @@
 # Como contribuir
 Obrigado pelo interesse no Projeto de Desenvolvimento Espacial Aberto. A colaboração pode acontecer por pesquisa bibliográfica, revisão de texto, análise de dados, programação, desenho, documentação, tradução e discussão científica.
 
-### Contribuindo
 
+### Contribuindo
 
 Clicando em fork e apertando o botão create fork,vocẽ pode criar um fork:
 <img width="1207" height="53" alt="image" src="https://github.com/user-attachments/assets/edef5d97-5ac1-45cd-b24b-6ad50ec7d34c" />
@@ -24,17 +24,9 @@ Outra opção é criar uma pasta em seu computador, mas isso requer alguns passo
 
 
 
-
-
-
-
-
-
-
-
-
-
-#### Opção Pasta no computador
+<details>
+  
+<summary><h2> Opção Pasta no computador </h2></summary>
 
 Primeiro configurar o Git no computador: no caso do Windows https://git-scm.com/install/windows.
 
@@ -142,7 +134,7 @@ com um botão contribute> Open pull request.
 Clique nele, escreva o título/descrição e envie o Pull Request.
 
 Atenção também, com as sincronizações do repositório principal, no fork quando uma atualização acontece é possível sincronizar usan o botão Sync fork.
-
+</details>
 ## Antes de começar
 
 1. Leia o `README.md` e o escopo em `docs/proposta-inicial.md`.
