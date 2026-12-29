@@ -31,6 +31,35 @@ Instalar o Github CLI ```https://cli.github.com/``` e rodar o comando no termina
 Opção B: HTTPS com Gerenciador de Credenciais (Padrão no Windows)
 No primeiro git push ou git clone de um repositório privado, uma janela do navegador abrirá automaticamente pedindo para fazer login no GitHUB e autorizar o acesso.
 
+*Nota: quando der ```git push``` pode ser exigido o usuário e a senha, e a senha pode dar algum erro, uma coisa que se pode fazer é criar um token e usar ele como senha:
+
+Clicar no círculo do seu perfil e ir em settings:
+
+<img width="277" height="71" alt="image" src="https://github.com/user-attachments/assets/92bd5930-0a95-4096-bedc-8ed2caaa6f9e" />
+
+<img width="241" height="42" alt="image" src="https://github.com/user-attachments/assets/88b5a294-9600-4dcb-ad8c-9291a1a52fc2" />
+
+Ir em Developer settings:
+
+<img width="322" height="42" alt="image" src="https://github.com/user-attachments/assets/941f007a-da81-4247-ae55-dfc96b4250a5" />
+
+Ir em Personal Acess Tokens:
+
+<img width="228" height="40" alt="image" src="https://github.com/user-attachments/assets/7667759f-f584-4dd7-a7ec-5278379468eb" />
+
+Ir em Generate New Token (Classic):
+
+<img width="318" height="159" alt="image" src="https://github.com/user-attachments/assets/fd47ac21-46b2-47ad-8f05-2404ff59b56f" />
+
+Não se esqueça de Marcar a caixa Repo:
+
+<img width="807" height="229" alt="image" src="https://github.com/user-attachments/assets/b2dccf2a-a64c-4320-952e-27038d73775b" />
+
+Com isso será gerado um código, que no momento que der ```git push``` e caso seja pedido o Username: que é o nome do seu usuário no git.
+Esse código pode  ser inserido logo em seguida no Password:(código do token).
+
+
+
 ### Testar se está funcionando
 ``gìt config --list``
 
