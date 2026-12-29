@@ -4,6 +4,8 @@ Obrigado pelo interesse no Projeto de Desenvolvimento Espacial Aberto. A colabor
 
 ### Contribuindo
 
+<details>
+  <summary><h2> Opção software/site </h2></summary>
 Clicando em fork e apertando o botão create fork,vocẽ pode criar um fork:
 <img width="1207" height="53" alt="image" src="https://github.com/user-attachments/assets/edef5d97-5ac1-45cd-b24b-6ad50ec7d34c" />
 
@@ -20,7 +22,7 @@ Clique nele, escreva o título/descrição e envie o Pull Request.
 
 
 Outra opção é criar uma pasta em seu computador, mas isso requer alguns passo.
-
+</details>
 
 
 
@@ -135,6 +137,7 @@ Clique nele, escreva o título/descrição e envie o Pull Request.
 
 Atenção também, com as sincronizações do repositório principal, no fork quando uma atualização acontece é possível sincronizar usan o botão Sync fork.
 </details>
+
 ## Antes de começar
 
 1. Leia o `README.md` e o escopo em `docs/proposta-inicial.md`.
