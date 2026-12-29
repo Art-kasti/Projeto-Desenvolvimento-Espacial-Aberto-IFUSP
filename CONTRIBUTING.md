@@ -3,7 +3,7 @@
 Obrigado pelo interesse no Projeto de Desenvolvimento Espacial Aberto. A colaboração pode acontecer por pesquisa bibliográfica, revisão de texto, análise de dados, programação, desenho, documentação, tradução e discussão científica.
 
 ## Preparando o ambiente
-Primeiro configura o Git no computador: no caso do Windows https://git-scm.com/install/windows.
+Primeiro configurar o Git no computador: no caso do Windows https://git-scm.com/install/windows.
 
 No Linux(Ubuntu/Debian): Abrindo o terminal e rode:
 ```sudo apt update && sudo apt install git```
