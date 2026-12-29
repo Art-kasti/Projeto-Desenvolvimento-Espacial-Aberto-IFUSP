@@ -2,7 +2,7 @@
 Obrigado pelo interesse no Projeto de Desenvolvimento Espacial Aberto. A colaboração pode acontecer por pesquisa bibliográfica, revisão de texto, análise de dados, programação, desenho, documentação, tradução e discussão científica.
 
 
-### Contribuindo
+## Contribuindo
 
 <details>
   <summary><h2> Opção software/site </h2></summary>
