@@ -2,6 +2,38 @@
 
 Obrigado pelo interesse no Projeto de Desenvolvimento Espacial Aberto. A colaboração pode acontecer por pesquisa bibliográfica, revisão de texto, análise de dados, programação, desenho, documentação, tradução e discussão científica.
 
+## Preparando o ambiente
+Primeiro configura o Git no computador: no caso do Windows https://git-scm.com/install/windows.
+
+No Linux(Ubuntu/Debian): Abrindo o terminal e rode:
+```sudo apt update && sudo apt install git```
+
+No macOS: Abrir o terminal e rodar ```git --version``` (se não estiver instalado, o sitema abrirá uma janela para instalar automaticamente).
+
+### Identificando o usuário 
+O Git exige saber quem está fazendo a alteração no código. No terminal (ou Git Bash),
+rodar os dois comandos abaixo trocando pelos dados da pessoa (o e-mail deve ser o mesmo usado no GitHub):
+
+```git config --global user.name "Seu Nome"```
+
+
+```git config --global user.email "seuemail@exemplo.com"```
+
+(Opcional) Definir ``m̀ain`` como o nome padrão da branch principal:
+```git config --global init.defaultBranch main```
+
+### Conectar com o GitHub (Autentificação)
+Opção A: GitHub CLI (Mais fácil para iniciantes)
+Instalar o Github CLI ```https://cli.github.com/``` e rodar o comando no terminal. Ele abre o navegador para fazer login com um clique:
+```gh auth login```
+
+
+Opção B: HTTPS com Gerenciador de Credenciais (Padrão no Windows)
+No primeiro git push ou git clone de um repositório privado, uma janela do navegador abrirá automaticamente pedindo para fazer login no GitHUB e autorizar o acesso.
+
+### Testar se está funcionando
+``gìt config --list``
+
 ## Antes de começar
 
 1. Leia o `README.md` e o escopo em `docs/proposta-inicial.md`.
