@@ -23,6 +23,17 @@ Outra opção é criar uma pasta em seu computador, mas isso requer alguns passo
 
 
 
+
+
+
+
+
+
+
+
+
+
+
 #### Opção Pasta no computador
 
 Primeiro configurar o Git no computador: no caso do Windows https://git-scm.com/install/windows.
