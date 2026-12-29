@@ -64,6 +64,17 @@ Esse código pode  ser inserido logo em seguida no Password:(código do token).
 ### Testar se está funcionando
 ``gìt config --list``
 
+### Contribuindo
+
+Clicando em fork:
+<img width="1207" height="53" alt="image" src="https://github.com/user-attachments/assets/edef5d97-5ac1-45cd-b24b-6ad50ec7d34c" />
+
+Você pode criar um fork
+<img width="155" height="44" alt="image" src="https://github.com/user-attachments/assets/fe022391-a74e-4a97-ba83-bb08b358d009" />
+
+
+
+
 ## Antes de começar
 
 1. Leia o `README.md` e o escopo em `docs/proposta-inicial.md`.
