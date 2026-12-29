@@ -19,7 +19,7 @@ rodar os dois comandos abaixo trocando pelos dados da pessoa (o e-mail deve ser 
 
 ```git config --global user.email "seuemail@exemplo.com"```
 
-(Opcional) Definir ``m̀ain`` como o nome padrão da branch principal:
+(Opcional) Definir ``main`` como o nome padrão da branch principal:
 ```git config --global init.defaultBranch main```
 
 ### Conectar com o GitHub (Autentificação)
