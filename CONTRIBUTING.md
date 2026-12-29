@@ -105,7 +105,7 @@ Você pode adicionar(upload) ou criar arquivos também diretamente na página do
 Na página do fork que você criou, apertando o botão verde CODE, copie o link HTTPS,
 ```https://github.com```
 
-Escolha uma pasta onde vai colocar, no ubuntu, é possivel clicar com o botão direito e abrir no terminal, o windows também tem um recurso semelhante, possível usar comandos para isso também escolha a melhor opção para você:
+Escolha uma pasta onde vai colocar. No ubuntu, é possivel clicar com o botão direito e abrir no terminal, o windows também tem um recurso semelhante, é possível usar comandos para isso também, escolha a melhor opção para você:
 
 <img width="553" height="456" alt="image" src="https://github.com/user-attachments/assets/dde31cb8-6c5d-41ad-9431-94acaa10bb81" />
 
@@ -113,7 +113,7 @@ Escolha onde quer salvar e rode:
 ```git clone https://github.com```
 ```cd NOME_DO_REPO```
 
-Pronto com isso você vai ter uma pasta semelhante no seu computador. Nessa pasta você pode criar ou editar arquivos, quando por exemplo criar uma pasta como exemplo a pasta teste:
+Pronto com isso, você vai ter uma pasta semelhante no seu computador. Nessa pasta você pode criar ou editar arquivos, quando por exemplo criar uma pasta, como exemplo a pasta teste:
 <img width="660" height="416" alt="image" src="https://github.com/user-attachments/assets/0d93a610-fe38-4460-85b5-5531e47354ab" />
 
 Você pode abrir o terminal na pasta com os arquivos e dar os seguintes comandos para enviar para seu fork no GitHub:
@@ -126,13 +126,10 @@ Você pode abrir o terminal na pasta com os arquivos e dar os seguintes comandos
 
 ### Mandar as alterações para o repositório original (Pull Request)
 Como você clonou o fork, o ```git push``` atualiza apenas a sua cópia no GitHub. Para enviar ao dono original:
-Acesse a página do seu fork no navegador.
+Acesse a página do seu fork no navegador. Vai aparecer uma faixa dizendo "This branch is 1 commit ahead..."
+com um botão contribute> Open pull request. Clique nele, escreva o título/descrição e envie o Pull Request. 
 
-Vai aparecer uma faixa dizendo "This branch is 1 commit ahead..."
-com um botão contribute> Open pull request.
-Clique nele, escreva o título/descrição e envie o Pull Request.
-
-Atenção também, com as sincronizações do repositório principal, no fork quando uma atualização acontece é possível sincronizar usan o botão Sync fork.
+Atenção também, com às sincronizações do repositório principal, no fork quando uma atualização acontece é possível sincronizar usan o botão Sync fork.
 </details>
 
 ## Antes de começar
