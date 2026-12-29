@@ -53,7 +53,8 @@ Ir em Generate New Token (Classic):
 
 Não se esqueça de Marcar a caixa Repo:
 
-<img width="807" height="229" alt="image" src="https://github.com/user-attachments/assets/b2dccf2a-a64c-4320-952e-27038d73775b" />
+<img width="795" height="241" alt="image" src="https://github.com/user-attachments/assets/cbf6234c-1366-4e33-92e8-c62fcc25f03b" />
+
 
 Com isso será gerado um código, que no momento que der ```git push``` e caso seja pedido o Username: que é o nome do seu usuário no git.
 Esse código pode  ser inserido logo em seguida no Password:(código do token).
