@@ -65,10 +65,10 @@ As atividades experimentais ficariam condicionadas à infraestrutura, orientaç�
 2. **Plataformas experimentais:** arquitetura modular, recuperação e reutilização de cargas de pesquisa.
 3. **Instrumentação:** sensores, aquisição de dados e telemetria.
 4. **Ambiente de alta altitude:** estudo de temperatura, pressão, radiação UV e outras condições ambientais.
-5. **Tecnologias espaciais:** revisão teórica de propulsão, métodos alternativos de acesso ao espaço, alternativo aos tradicionais foguetes(exemplo balões estratosféricos, dirigiveis, skyhook, etc.) e mitigação de detritos.
+5. **Tecnologias espaciais:** revisão teórica de propulsão, métodos alternativos de acesso ao espaço, alternativo aos tradicionais foguetes(exemplo balões estratosféricos, dirigiveis, skyhook, etc...) e mitigação de detritos.
 6. **Modelagem e dados:** simulações, análise e publicação de conjuntos de dados.
 7. **Lançadores:** ideias de lançadores e outras formas de propulsão alternativas (sei que é meio redundante por que isso já se apresenta em Tecnologia espaciais, mas talvez seja um enfoque mais específíco).
-8. **Conceitos** ideias de conceitos, de veículos espaciais, métodos de locomoção até a órbita, espacial, etc. Mesmo que um estudo conceitual com um pouco de teoria.
+8. **Conceitos** ideias de conceitos, de veículos espaciais, métodos de locomoção até a órbita, espacial, etc. Mesmo que um estudo conceitual com um pouco de teoria (aquelas propostas mais conceituais de Tecnologias espaciais também se encaixam aqui).
 9. **Ferramentas e métodos educativos:** métodos e ferramentas educativas que podem auxiliar na compreensão, ensino e divulgação do conteúdo aqui desenvolvido.
     
 ## Princípios
