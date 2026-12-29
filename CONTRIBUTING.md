@@ -102,7 +102,6 @@ Clicando em fork e apertando o botão create fork,vocẽ pode criar um fork:
 Você pode adicionar(upload) ou criar arquivos também diretamente na página do seu fork:
 <img width="930" height="168" alt="image" src="https://github.com/user-attachments/assets/6bbb5bde-c886-487d-9494-8cc258edd3bb" />
 
-Outra opção é criar uma pasta em seu computador
 Na página do fork que você criou, apertando o botão verde CODE, copie o link HTTPS,
 ```https://github.com```
 
