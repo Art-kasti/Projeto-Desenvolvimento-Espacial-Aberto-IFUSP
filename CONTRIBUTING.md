@@ -34,7 +34,7 @@ No Linux(Ubuntu/Debian): Abrindo o terminal e rode:
 
 No macOS: Abrir o terminal e rodar ```git --version``` (se não estiver instalado, o sitema abrirá uma janela para instalar automaticamente).
 
-#### Identificando o usuário 
+### Identificando o usuário 
 
 O Git exige saber quem está fazendo a alteração no código. No terminal (ou Git Bash),
 rodar os dois comandos abaixo trocando pelos dados da pessoa (o e-mail deve ser o mesmo usado no GitHub):
@@ -48,7 +48,7 @@ rodar os dois comandos abaixo trocando pelos dados da pessoa (o e-mail deve ser 
 
 ```git config --global init.defaultBranch main```
 
-#### Conectar com o GitHub (Autentificação)
+### Conectar com o GitHub (Autentificação)
 
 Opção A: GitHub CLI (Mais fácil para iniciantes)
 
@@ -92,6 +92,7 @@ Esse código pode  ser inserido logo em seguida no Password:(código do token).
 
 ### Testar se está funcionando
 ``gìt config --list``
+
 
 ### Contribuindo
 
