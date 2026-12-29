@@ -69,9 +69,37 @@ Esse código pode  ser inserido logo em seguida no Password:(código do token).
 Clicando em fork e apertando o botão create fork,vocẽ pode criar um fork:
 <img width="1207" height="53" alt="image" src="https://github.com/user-attachments/assets/edef5d97-5ac1-45cd-b24b-6ad50ec7d34c" />
 
+Na página do fork que você criou, apertando o botão verde CODE, copie o link HTTPS,
+```https://github.com```
+
+Escolha uma pasta onde vai colocar, no ubuntu, é possivel clicar com o botão direito e abrir no terminal, o windows também tem um recurso semelhante, possível usar comandos para isso também escolha a melhor opção para você:
+
+<img width="553" height="456" alt="image" src="https://github.com/user-attachments/assets/dde31cb8-6c5d-41ad-9431-94acaa10bb81" />
+
+Escolha onde quer salvar e rode:
+```git clone https://github.com```
+```cd NOME_DO_REPO```
+
+Pronto com isso você vai ter uma pasta semelhante no seu computador. Nessa pasta você pode criar ou editar arquivos, quando por exemplo criar uma pasta como exemplo a pasta teste:
+<img width="660" height="416" alt="image" src="https://github.com/user-attachments/assets/0d93a610-fe38-4460-85b5-5531e47354ab" />
+
+Você pode abrir o terminal na pasta com os arquivos e dar os seguintes comandos para enviar para seu fork no GitHub:
+
+```git add .```
+
+```git commit -m "Minha contribuição"```
+
+```git push```
+### Mandar as alterações para o repositório original (Pull Request)
+Como você clonou o fork, o ´´´git push´´´ atualiza apenas a sua cópia no GitHub. Para enviar ao dono original:
+Acesse a página do seu fork no navegador.
+
+Vai aparecer uma faixa dizendo "This branch is 1 commit ahead..."
+com um botão contribute> Open pull request.
+Clique nele, escreva o título/descrição e envie o Pull Request.
 
 
-
+No computador escolha onde quer salvar 
 
 ## Antes de começar
 
