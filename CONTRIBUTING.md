@@ -21,7 +21,8 @@ No Linux(Ubuntu/Debian): Abrindo o terminal e rode:
 
 No macOS: Abrir o terminal e rodar ```git --version``` (se não estiver instalado, o sitema abrirá uma janela para instalar automaticamente).
 
-### Identificando o usuário 
+#### Identificando o usuário 
+
 O Git exige saber quem está fazendo a alteração no código. No terminal (ou Git Bash),
 rodar os dois comandos abaixo trocando pelos dados da pessoa (o e-mail deve ser o mesmo usado no GitHub):
 
@@ -31,15 +32,19 @@ rodar os dois comandos abaixo trocando pelos dados da pessoa (o e-mail deve ser 
 ```git config --global user.email "seuemail@exemplo.com"```
 
 (Opcional) Definir ``main`` como o nome padrão da branch principal:
+
 ```git config --global init.defaultBranch main```
 
-### Conectar com o GitHub (Autentificação)
+#### Conectar com o GitHub (Autentificação)
+
 Opção A: GitHub CLI (Mais fácil para iniciantes)
+
 Instalar o Github CLI ```https://cli.github.com/``` e rodar o comando no terminal. Ele abre o navegador para fazer login com um clique:
 ```gh auth login```
 
 
 Opção B: HTTPS com Gerenciador de Credenciais (Padrão no Windows)
+
 No primeiro git push ou git clone de um repositório privado, uma janela do navegador abrirá automaticamente pedindo para fazer login no GitHUB e autorizar o acesso.
 
 *Nota: quando der ```git push``` pode ser exigido o usuário e a senha, e a senha pode dar algum erro, uma coisa que se pode fazer é criar um token e usar ele como senha:
