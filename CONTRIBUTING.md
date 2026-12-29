@@ -18,7 +18,8 @@ Com o botão contribute> Open pull request. Clique nele, escreva o título/descr
 
 Atenção também, com as sincronizações do repositório principal. No fork quando uma atualização acontece é possível sincronizar usando o botão Sync fork.
 
-Outra opção é criar uma pasta em seu computador, mas isso requer alguns passo.
+Outra opção é criar uma pasta em seu computador, mas isso requer alguns passos.
+
 </details>
 
 
