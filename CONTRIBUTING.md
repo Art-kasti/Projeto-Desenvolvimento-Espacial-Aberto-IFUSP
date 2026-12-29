@@ -16,7 +16,7 @@ Você pode adicionar(upload) ou criar arquivos também diretamente na página do
 Caso você adicione algo, realize um commit vai aparecer uma faixa dizendo "This branch is 1 commit ahead..."
 Com o botão contribute> Open pull request. Clique nele, escreva o título/descrição e envie o Pull Request.
 
-Atenção também, com as sincronizações do repositório principal, no fork quando uma atualização acontece é possível sincronizar usan o botão Sync fork.
+Atenção também, com as sincronizações do repositório principal. No fork quando uma atualização acontece é possível sincronizar usando o botão Sync fork.
 
 Outra opção é criar uma pasta em seu computador, mas isso requer alguns passo.
 </details>
