@@ -134,6 +134,8 @@ Atenção também, com às sincronizações do repositório principal, no fork q
 </details>
 
 
+##Contribuindo GitLab
+
 <details>
 <summary><h2>Contribuindo pelo GitLab da USP(clicar para abrir)</h2></summary>
 
