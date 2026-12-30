@@ -135,7 +135,7 @@ Atenção também, com às sincronizações do repositório principal, no fork q
 
 
 <details>
-<summary><h2>Contribuindo pelo GitLab da USP</h2></summary>
+<summary><h2>Contribuindo pelo GitLab da USP(clicar para abrir)</h2></summary>
 
 Esta modalidade é destinada aos colaboradores
 que possuem acesso autorizado ao repositório
