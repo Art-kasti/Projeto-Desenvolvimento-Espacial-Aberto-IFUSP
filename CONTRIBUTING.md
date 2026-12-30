@@ -192,6 +192,7 @@ contribuição seja avaliada.
 
 Evite realizar alterações diretamente na branch
 principal sem revisão prévia.
+
 </details>
 
 
