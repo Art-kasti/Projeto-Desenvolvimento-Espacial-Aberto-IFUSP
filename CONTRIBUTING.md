@@ -134,6 +134,7 @@ Atenção também, com às sincronizações do repositório principal, no fork q
 </details>
 
 
+<details>
 <h2><summary> Contribuindo pelo GitLab da USP </h2></summary>
 
 Esta modalidade é destinada aos colaboradores
@@ -191,7 +192,6 @@ contribuição seja avaliada.
 
 Evite realizar alterações diretamente na branch
 principal sem revisão prévia.
-
 </details>
 
 
