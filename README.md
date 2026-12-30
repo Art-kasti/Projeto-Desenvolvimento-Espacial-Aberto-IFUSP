@@ -2,25 +2,47 @@
 
 A iniciativa busca desenvolver progressivamente conhecimentos científicos, materiais, instrumentação e tecnologias aeroespaciais, começando por pesquisas experimentais de menor complexidade e avançando conforme a capacidade técnica, infraestrutura, colaboração e autorizações disponíveis.
 
-> **Status:** Fase 0 — organização, revisão bibliográfica e definição do primeiro estudo experimental.  
+
+> **Status:** Fase 0 — organização, revisão bibliográfica e definição do primeiro estudo experimental.
+>
 > **Natureza:** iniciativa independente em estruturação; não representa oficialmente o IFUSP, a USP ou qualquer outra instituição.
-> **Aviso:** [GitHub](https://github.com/TiagoAndradeDominguesAlFisica/Projeto-Desenvolvimento-Espacial-Aberto-IFUSP).  
-> O repositório no [GitLab da USP](https://gitlab.uspdigital.usp.br/11882990/projeto-desenvolvimento-espacial-aberto-ifusp).
-> 
-> **Repositório oficial:** O desenvolvimento principal,
-> incluindo commits, branches de trabalho e integração
-> das alterações, ocorre no GitLab da USP.
->
-> **Espelho público e colaboração externa:** O GitHub
-> disponibiliza uma cópia pública do projeto, permitindo
-> acompanhamento, divulgação, sugestões e contribuições
-> da comunidade externa.
->
-> Pull Requests são bem-vindos. As contribuições
-> aprovadas são avaliadas e integradas ao repositório
-> oficial no GitLab.
-> O projeto é uma iniciativa independente em estruturação
-> e não representa oficialmente o IFUSP ou a USP.
+
+## Repositórios e colaboração
+
+O projeto adota uma estrutura de desenvolvimento
+distribuída, com um repositório principal e um
+espelho público.
+
+### Repositório oficial de desenvolvimento
+
+[GitLab da USP](https://gitlab.uspdigital.usp.br/11882990/projeto-desenvolvimento-espacial-aberto-ifusp)
+
+O GitLab da USP constitui o núcleo de desenvolvimento
+do projeto, concentrando o histórico de alterações,
+as branches de trabalho, a revisão e a integração
+das contribuições.
+
+### Espelho público e colaboração externa
+
+[GitHub](https://github.com/Art-Kasti/Projeto-Desenvolvimento-Espacial-Aberto-IFUSP)
+
+O GitHub disponibiliza um espelho público do
+repositório, facilitando o acompanhamento, a
+divulgação e a participação da comunidade externa.
+
+Sugestões, Issues, forks e Pull Requests são
+bem-vindos.
+
+As contribuições externas serão avaliadas e, quando
+aprovadas, integradas ao repositório principal no
+GitLab da USP.
+
+O espelhamento do conteúdo Git ocorre
+automaticamente do GitLab para o GitHub.
+
+Para mais informações sobre como participar,
+consulte [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## Princípios orientadores
 
 O Projeto de Desenvolvimento Espacial Aberto IFUSP busca construir uma relação entre ciência, tecnologia, natureza e sociedade, e fundamentos que contemplam a responsabilidade e a cooperação no respeito à vida.
