@@ -133,8 +133,9 @@ com um botão contribute> Open pull request. Clique nele, escreva o título/desc
 Atenção também, com às sincronizações do repositório principal, no fork quando uma atualização acontece é possível sincronizar usan o botão Sync fork.
 </details>
 
+
 <details>
-<h2><summary> Contribuindo pelo GitLab da USP </h2></summary>
+<summary><strong>Contribuindo pelo GitLab da USP</strong></summary>
 
 Esta modalidade é destinada aos colaboradores
 que possuem acesso autorizado ao repositório
