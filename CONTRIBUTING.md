@@ -2,7 +2,7 @@
 Obrigado pelo interesse no Projeto de Desenvolvimento Espacial Aberto. A colaboração pode acontecer por pesquisa bibliográfica, revisão de texto, análise de dados, programação, desenho, documentação, tradução e discussão científica.
 
 
-## Contribuindo
+## Contribuindo GitHub
 
 <details>
   <summary><h2> Opção software/site(clicar para abrir) </h2></summary>
@@ -133,6 +133,67 @@ com um botão contribute> Open pull request. Clique nele, escreva o título/desc
 Atenção também, com às sincronizações do repositório principal, no fork quando uma atualização acontece é possível sincronizar usan o botão Sync fork.
 </details>
 
+<details>
+<h2><summary> Contribuindo pelo GitLab da USP</h2></summary>
+
+Esta modalidade é destinada aos colaboradores
+que possuem acesso autorizado ao repositório
+principal.
+
+### Pelo navegador
+
+1. Acesse o repositório no GitLab.
+2. Consulte as Issues e atividades existentes.
+3. Crie uma branch para sua contribuição.
+4. Crie ou edite os arquivos necessários.
+5. Registre as alterações por meio de commits.
+6. Abra um Merge Request para a branch main.
+7. Aguarde a revisão e integração da contribuição.
+
+### Pelo computador
+
+Clone o repositório principal:
+
+    git clone https://gitlab.uspdigital.usp.br/11882990/projeto-desenvolvimento-espacial-aberto-ifusp.git
+
+Entre na pasta do projeto:
+
+    cd projeto-desenvolvimento-espacial-aberto-ifusp
+
+Atualize a branch principal:
+
+    git switch main
+    git pull --ff-only origin main
+
+Crie uma branch de trabalho:
+
+    git switch -c minha-contribuicao
+
+Após realizar as alterações, confira os arquivos:
+
+    git status
+    git diff
+
+Adicione os arquivos que deseja compartilhar:
+
+    git add CAMINHO_DO_ARQUIVO
+
+Registre a contribuição:
+
+    git commit -m "Descrição da contribuição"
+
+Envie a branch:
+
+    git push -u origin minha-contribuicao
+
+Abra um Merge Request pelo GitLab para que a
+contribuição seja avaliada.
+
+Evite realizar alterações diretamente na branch
+principal sem revisão prévia.
+</details>
+
+
 ## Antes de começar
 
 1. Leia o `README.md` e o escopo em `docs/proposta-inicial.md`.
@@ -157,6 +218,26 @@ Atenção também, com às sincronizações do repositório principal, no fork q
 - Não inclua dados pessoais, credenciais, chaves, informações privadas ou material de terceiros sem permissão.
 - Não apresente protótipos não testados como sistemas validados.
 - Preserve os arquivos-fonte editáveis e descreva as ferramentas/versões usadas.
+### Integração das contribuições externas
+
+Os Pull Requests enviados pelo GitHub serão
+avaliados pelos responsáveis pela manutenção
+do projeto.
+
+Quando aprovadas, as alterações serão integradas
+ao repositório principal no GitLab da USP,
+preservando a autoria das contribuições.
+
+O GitHub será posteriormente atualizado pelo
+espelhamento automático.
+
+A integração não será realizada diretamente na
+branch principal do GitHub, evitando divergências
+entre os repositórios.
+
+Issues, Pull Requests, Merge Requests e discussões
+não são sincronizados automaticamente entre as
+duas plataformas.
 
 ## Segurança e responsabilidade
 
@@ -175,3 +256,51 @@ Atividades que possam causar danos graves ou envolver riscos não controlados n�
 Seja cordial. Critique ideias e métodos, não pessoas. Reconheça contribuições e fontes. Ao propor conteúdo de terceiros, informe a origem e a licença.
 
 Ao enviar uma contribuição, você confirma que tem direito de compartilhá-la e aceita que ela seja distribuída sob a licença indicada para aquele tipo de conteúdo, a ser explicitada no repositório, salvo acordo explícito diferente estabelecido antes da incorporação.
+## Organização do desenvolvimento
+
+O projeto possui dois ambientes complementares de
+desenvolvimento e colaboração.
+
+### GitLab da USP — repositório principal
+
+https://gitlab.uspdigital.usp.br/11882990/projeto-desenvolvimento-espacial-aberto-ifusp
+
+O GitLab constitui o núcleo de desenvolvimento do
+projeto, concentrando o histórico oficial, as branches
+de trabalho e a integração das contribuições.
+
+Colaboradores com acesso autorizado ao repositório
+podem participar diretamente pelo GitLab, utilizando
+branches, Issues e Merge Requests.
+
+### GitHub — espelho público e colaboração externa
+
+https://github.com/Art-Kasti/Projeto-Desenvolvimento-Espacial-Aberto-IFUSP
+
+O GitHub facilita a participação de colaboradores
+externos, incluindo estudantes, professores,
+pesquisadores, escolas, instituições e pessoas
+interessadas.
+
+Não é necessário possuir uma conta institucional
+da USP para contribuir pelo GitHub.
+
+As contribuições podem ser realizadas por meio de
+Issues, forks e Pull Requests.
+
+As contribuições aprovadas serão integradas ao
+repositório principal no GitLab e posteriormente
+sincronizadas com o GitHub.
+
+### Qual ambiente utilizar?
+
+- Possuo acesso autorizado ao GitLab da USP:
+  posso contribuir diretamente pelo GitLab.
+- Não possuo acesso ao GitLab da USP:
+  posso contribuir pelo GitHub.
+- Não possuo experiência com Git ou programação:
+  posso participar pelo navegador, utilizando
+  os tutoriais apresentados neste documento.
+
+Conhecimentos de programação não são requisitos
+para participar do projeto.
